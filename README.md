@@ -38,7 +38,7 @@
 |---|---|
 | [お前！あの社壊したんか！？](https://unityroom.com/games/yashirodestroy) | Unity1week（お題「しろ」）参加作。祠を打ち飛ばして、奥の社を壊すワンクリックゲームです |
 | [BAMBOO OF CHICKEN](https://github.com/Shikoku-SatoYuto/GW) | 大学のゼミで制作。ニワトリが道具を持ち替えてタケノコを収穫する三人称アクション |
-| [ShikokuAteam](https://github.com/Shikoku-SatoYuto/ShikokuAteam) | 大学の講義でのチーム制作物。パグを操作して、制限時間内に骨を集める3Dアクション |
+| [RUNING PUG!](https://github.com/Shikoku-SatoYuto/ShikokuAteam) | 大学の講義でのチーム制作物。パグを操作して、制限時間内に骨を集める3Dアクション |
 
 ---
 
